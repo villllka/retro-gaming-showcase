@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Галерея ассетов · Indie Frame</title>
+    <meta
+      name="description"
+      content="Галерея пиксель-ассетов с фильтрами и каруселью. Ссылки на площадки с графикой для игр."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__grid"></div>
+      <div class="ambient__liquid"></div>
+      <div class="ambient__liquid ambient__liquid--2"></div>
+      <div class="ambient__holo"></div>
+      <div class="ambient__holo ambient__holo--2"></div>
+      <div class="y2k-floats">
+        <img src="./assets/img/y2k/shape-b-02.png" alt="" class="y2k-shape y2k-shape--1" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-b-05.png" alt="" class="y2k-shape y2k-shape--2" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-b-08.png" alt="" class="y2k-shape y2k-shape--3" width="100" height="100" />
+        <img src="./assets/img/y2k/shape-b-11.png" alt="" class="y2k-shape y2k-shape--4" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-w-01.png" alt="" class="y2k-shape y2k-shape--5" width="100" height="100" />
+        <img src="./assets/img/y2k/shape-w-03.png" alt="" class="y2k-shape y2k-shape--6" width="100" height="100" />
+      </div>
+    </div>
+    <div class="grain"></div>
+
+    <header class="topbar">
+      <div class="topbar__title">
+        Галерея
+        <span>локальные PNG · фильтры</span>
+      </div>
+      <div class="topbar__body">
+        <a class="brand" href="./index.html">INDIE<span>FRAME</span></a>
+        <nav>
+          <a href="./index.html">Журнал</a>
+          <a class="active" href="./references.html">Галерея</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="page-header">
+        <p class="meta">Каталог файлов</p>
+        <h1>Галерея пиксель-ассетов</h1>
+        <p class="lead">
+          У каждой карточки — превью, имя файла и путь внутри исходного архива.
+          Отметьте нужные PNG и скачайте одним ZIP; выбор сохраняется в браузере.
+        </p>
+      </section>
+
+      <p id="catalogLoading" class="catalog-loading">Загрузка каталога…</p>
+
+      <section class="carousel" aria-label="Подборка из галереи">
+        <div class="carousel-frame">
+          <button id="carouselPrev" class="carousel-btn" type="button" aria-label="Предыдущий слайд">←</button>
+          <div class="carousel-track-wrap">
+            <div id="carouselTrack" class="carousel-track"></div>
+          </div>
+          <button id="carouselNext" class="carousel-btn" type="button" aria-label="Следующий слайд">→</button>
+        </div>
+        <div id="carouselDots" class="carousel-dots" aria-label="Навигация по слайдам"></div>
+      </section>
+
+      <section class="filters">
+        <label>
+          Поиск
+          <input
+            id="searchInput"
+            type="search"
+            placeholder="имя файла, фрагмент пути, категория…"
+          />
+        </label>
+        <label>
+          Тип
+          <select id="categoryFilter"></select>
+        </label>
+        <label>
+          Коллекция
+          <select id="packFilter"></select>
+        </label>
+      </section>
+
+      <section class="result-row">
+        <p id="resultCount">Найдено: 0</p>
+        <div class="result-actions">
+          <span id="selectionCount" class="selection-hint" aria-live="polite">Выбрано: 0</span>
+          <button id="selectFilteredBtn" class="btn ghost small" type="button">
+            Все в выдаче
+          </button>
+          <button id="clearSelectionBtn" class="btn ghost small" type="button" disabled>
+            Снять выбор
+          </button>
+          <button id="downloadSelectedBtn" class="btn primary small" type="button" disabled>
+            Скачать ZIP
+          </button>
+          <button id="clearFilters" class="btn ghost small" type="button">Сбросить фильтры</button>
+        </div>
+      </section>
+      <p id="downloadStatus" class="download-status" hidden aria-live="polite"></p>
+
+      <section id="referenceGrid" class="reference-grid" tabindex="-1"></section>
+
+      <section class="resource-section resource-section--compact">
+        <h2 class="resource-section__title">Ещё ассеты для игр</h2>
+        <ul class="resource-list resource-list--inline">
+          <li>
+            <a href="https://opengameart.org/" rel="noopener noreferrer" target="_blank">OpenGameArt</a>
+          </li>
+          <li>
+            <a href="https://itch.io/game-assets" rel="noopener noreferrer" target="_blank">itch.io</a>
+          </li>
+          <li>
+            <a href="https://kenney.nl/assets" rel="noopener noreferrer" target="_blank">Kenney</a>
+          </li>
+          <li>
+            <a href="https://craftpix.net/freebies/" rel="noopener noreferrer" target="_blank">Craftpix</a>
+          </li>
+          <li>
+            <a href="https://lospec.com/" rel="noopener noreferrer" target="_blank">Lospec</a>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p><a href="./index.html">На главную</a> · каталог хранится в репозитории рядом с превью</p>
+    </footer>
+    <script src="./assets/vendor/jszip.min.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

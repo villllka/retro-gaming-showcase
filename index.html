@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Indie Frame — журнал и галерея пиксель-ассетов</title>
+    <meta
+      name="description"
+      content="Подборка пиксель-графики для инди-проектов: галерея локальных паков и ссылки на площадки с лицензиями."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="ambient" aria-hidden="true">
+      <div class="ambient__grid"></div>
+      <div class="ambient__liquid"></div>
+      <div class="ambient__liquid ambient__liquid--2"></div>
+      <div class="ambient__holo"></div>
+      <div class="ambient__holo ambient__holo--2"></div>
+      <div class="y2k-floats">
+        <img src="./assets/img/y2k/shape-b-01.png" alt="" class="y2k-shape y2k-shape--1" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-b-04.png" alt="" class="y2k-shape y2k-shape--2" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-b-07.png" alt="" class="y2k-shape y2k-shape--3" width="100" height="100" />
+        <img src="./assets/img/y2k/shape-b-10.png" alt="" class="y2k-shape y2k-shape--4" width="120" height="120" />
+        <img src="./assets/img/y2k/shape-w-02.png" alt="" class="y2k-shape y2k-shape--5" width="100" height="100" />
+        <img src="./assets/img/y2k/shape-w-04.png" alt="" class="y2k-shape y2k-shape--6" width="100" height="100" />
+      </div>
+    </div>
+    <div class="grain"></div>
+
+    <header class="topbar">
+      <div class="topbar__title">
+        Indie Frame
+        <span>журнал · галерея · 2026</span>
+      </div>
+      <div class="topbar__body">
+        <a class="brand" href="./index.html">INDIE<span>FRAME</span></a>
+        <nav>
+          <a class="active" href="./index.html">Журнал</a>
+          <a href="./references.html">Галерея</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="page">
+      <section class="hero editorial">
+        <div>
+          <p class="meta">О проекте</p>
+          <h1>Каталог пиксель-ассетов для инди</h1>
+          <p class="lead">
+            Здесь собраны превью файлов из ваших архивов: удобно смотреть палитру,
+            тип спрайта и путь внутри пакета. Оформление — сетка и стеклянные
+            панели, чтобы отделять интерфейс от самого пиксель-арта.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary cta" href="./references.html">
+              <span class="btn-icon" aria-hidden="true">&gt;</span>
+              <span>Открыть галерею</span>
+              <span class="btn-trail" aria-hidden="true">→</span>
+            </a>
+            <a class="btn ghost cta" href="./references.html#referenceGrid">
+              <span class="btn-icon" aria-hidden="true">□</span>
+              <span>Все файлы списком</span>
+              <span class="btn-trail" aria-hidden="true">→</span>
+            </a>
+          </div>
+          <div class="hero-proof">
+            <span>Pack 01 — 193 PNG</span>
+            <span>pixel_16_woods</span>
+            <span>Фильтры по типу</span>
+          </div>
+        </div>
+        <article class="hero-media-card">
+          <p class="meta">Пример кадра</p>
+          <h3>Фон из коллекции</h3>
+          <div class="media-preview">
+            <img
+              class="pixel-art"
+              src="./assets/img/ref-bg-03.png"
+              alt=""
+              width="640"
+              height="400"
+            />
+          </div>
+          <p class="muted-text">
+            Превью без сглаживания, как в редакторе: удобно оценивать контраст и
+            силуэт.
+          </p>
+          <div class="mini-stat">
+            <strong>194</strong>
+            <span>позиций в каталоге галереи</span>
+          </div>
+        </article>
+      </section>
+
+      <section class="quick-cards">
+        <article class="quick-card">
+          <img src="./assets/img/deco-sun.png" alt="" width="64" height="64" />
+          <div>
+            <h4>Фоны</h4>
+            <p>Силуэты и планы для шапок и титульных кадров.</p>
+          </div>
+        </article>
+        <article class="quick-card">
+          <img src="./assets/img/deco-bush.png" alt="" width="64" height="64" />
+          <div>
+            <h4>Вода</h4>
+            <p>Камыши, кувшинки — модульные акценты.</p>
+          </div>
+        </article>
+        <article class="quick-card">
+          <img src="./assets/img/deco-rock.png" alt="" width="64" height="64" />
+          <div>
+            <h4>Тайлы</h4>
+            <p>Трава, камни, единая палитра сцены.</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="mag-grid">
+        <article class="feature-card cover">
+          <p class="meta">Рабочий процесс</p>
+          <h2>Moodboard за один проход</h2>
+          <p>
+            Отфильтруйте файлы по типу и коллекции, откройте превью 1:1 и сверяйтесь
+            с путём в архиве — так проще держать единый стиль уровня.
+          </p>
+        </article>
+        <article class="feature-card">
+          <p class="meta">Сетка</p>
+          <h3>Технический фон</h3>
+          <p>Линейка и моноширинный текст помогают воспринимать макет как чертёж.</p>
+        </article>
+        <article class="feature-card">
+          <p class="meta">Интерфейс</p>
+          <h3>Стеклянные панели</h3>
+          <p>Полупрозрачные блоки с размытием — контент отделён от фона сетки.</p>
+        </article>
+        <article class="feature-card wide">
+          <p class="meta">Локальные паки</p>
+          <h3>Полный набор PNG</h3>
+          <p>
+            Все спрайты из Pack 01 и лист pixel_16_woods доступны в галерее: поиск,
+            фильтры и карусель.
+          </p>
+          <a class="link-inline" href="./references.html">Перейти в галерею</a>
+        </article>
+      </section>
+
+      <section class="resource-section">
+        <h2 class="resource-section__title">Где брать пиксель-ассеты</h2>
+        <p class="resource-section__lead">
+          Площадки с явными лицензиями — всегда читайте условия у каждого пака перед
+          коммерческим использованием.
+        </p>
+        <ul class="resource-list">
+          <li>
+            <a href="https://opengameart.org/" rel="noopener noreferrer" target="_blank">OpenGameArt</a>
+            — большой архив бесплатной 2D-графики и тайлсетов с указанием лицензий.
+          </li>
+          <li>
+            <a href="https://itch.io/game-assets" rel="noopener noreferrer" target="_blank">itch.io — Game assets</a>
+            — маркет и бесплатные раздачи от авторов; фильтры по пиксель-арту и цене.
+          </li>
+          <li>
+            <a href="https://kenney.nl/assets" rel="noopener noreferrer" target="_blank">Kenney</a>
+            — наборы в едином стиле, часто CC0; удобно для прототипов.
+          </li>
+          <li>
+            <a href="https://craftpix.net/freebies/" rel="noopener noreferrer" target="_blank">Craftpix — freebies</a>
+            — бесплатные секции; проверяйте лицензию на каждый пак.
+          </li>
+          <li>
+            <a href="https://lospec.com/" rel="noopener noreferrer" target="_blank">Lospec</a>
+            — палитры, туториалы и каталог пиксель-ресурсов.
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© 2026 Indie Frame</p>
+    </footer>
+  </body>
+</html>
